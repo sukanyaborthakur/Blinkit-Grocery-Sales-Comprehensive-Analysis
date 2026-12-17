@@ -82,7 +82,7 @@ ________________________________________
 
 ##  Author
 **Sukanya Borthakur**  
-*Aspiring Data Analyst | Skilled in Power BI, Tableau, SQL, Python, AWS*  
+*Aspiring Data Analyst | Skilled in Power BI, Tableau, SQL, Python, AWS, Power Platform*  
 [LinkedIn Profile](https://www.linkedin.com/in/
 sukanya-borthakur-48592220a)
 )
